@@ -1,0 +1,16 @@
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Dataset yang tidak diperlukan aplikasi
+dataset/fashion_clean.csv
+dataset/fashion_clustered.csv
+dataset/train-*.parquet
+
+# Model yang tidak digunakan langsung oleh app.py
+models/similarity_matrix.pkl
+models/kmeans_model.pkl
+
+# File sistem
+.DS_Store
